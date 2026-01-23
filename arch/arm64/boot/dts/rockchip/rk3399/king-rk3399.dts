@@ -112,15 +112,7 @@
                 compatible = "rp_gpio";
                 base_value = <0>; //3288_5.1 = 0   3288_7.1.2 = 992  3288_ubuntu = 992   3399_7.1.2 = 1000 3399_ubuntu = 0  
 
-        gpio4c5 {
-                    gpio_num = <&gpio4 RK_PC5 GPIO_ACTIVE_HIGH>;
-                        gpio_function = <0>;            //0:output，1:input
-                };
-
-	gpio4d5 {
-                    gpio_num = <&gpio4 RK_PD5 GPIO_ACTIVE_HIGH>;
-                    gpio_function = <0>;
-            };
+		/* Removed gpio4c5/gpio4d5 from rp_gpio so they can be exported via sysfs */
 
     };
 };
@@ -197,5 +189,4 @@
         pinctrl-names = "default";
         pinctrl-0 = <&uart2c_xfer>;
 };
-
 
